@@ -16,7 +16,7 @@ let rtCurrencyConverter = {
         }
 
         // load from json if not existing
-        return fetch('assets/js/currency/configue.json')
+        return fetch('/assets/js/currency/configue.json')
             .then(response => response.json())
             .then(data => {
                 let defaultCurrency = data.defaultCurrency || 'usd'; 
@@ -38,7 +38,7 @@ let rtCurrencyConverter = {
         return supportedCurrencies.includes(preferredCurrency) ? preferredCurrency : defaultCurrency;
     },
     getCurrencySymbol: function (currencyCode) {
-        return fetch('assets/js/currency/currencies.json')
+        return fetch('/assets/js/currency/currencies.json')
             .then(response => response.json())
             .then(data => {
                 // Find the currency object that matches the given currencyCode
@@ -118,7 +118,7 @@ let rtCurrencyConverter = {
 
     getCurrencyConfig: async function () {
         try {
-            const response = await fetch('assets/js/currency/configue.json');
+            const response = await fetch('/assets/js/currency/configue.json');
             const config = await response.json();
             return config;
         } catch (error) {
@@ -187,7 +187,7 @@ let rtCurrencyConverter = {
     
         // update currency symbol
         allCurrencySymbolsEl.forEach(currencySymbolsEl => {
-            currencySymbolsEl.innerHTML = userPreferedCurrencySymbol;
+            currencySymbolsEl.textContent = userPreferedCurrencySymbol;
 
         });
 

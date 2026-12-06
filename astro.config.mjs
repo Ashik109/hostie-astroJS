@@ -1,6 +1,11 @@
-import { defineConfig } from 'astro/config';
+import { existsSync } from "node:fs";
+import { loadEnvFile } from "node:process";
+import { defineConfig } from "astro/config";
+
+if (existsSync(".env")) loadEnvFile(".env");
 
 export default defineConfig({
-  build: { format: 'directory' },
-  trailingSlash: 'always',
+  site: process.env.SITE_URL || undefined,
+  build: { format: "directory" },
+  trailingSlash: "always",
 });

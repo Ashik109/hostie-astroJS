@@ -1,0 +1,30 @@
+---
+const endpoint = import.meta.env.CONTACT_FORM_ENDPOINT?.trim();
+const validEndpoint = endpoint && (/^https:\/\/[^/\s]+(?:\/[^\s]*)?$/i.test(endpoint) || /^\/(?!\/)[^\\\s]+$/.test(endpoint));
+if (endpoint && !validEndpoint) throw new Error("CONTACT_FORM_ENDPOINT must be an HTTPS URL or a root-relative path.");
+---
+
+<form class="form__content" method="post" action={validEndpoint ? endpoint : undefined}>
+    {!validEndpoint && <p>Contact form preview. Connect a form endpoint to receive messages.</p>}
+    <fieldset class="border-0 p-0" disabled={!validEndpoint}>
+        <div class="form__control">
+            <input type="text" class="input-form" name="name" aria-label="Full name" placeholder="Full name" autocomplete="name" maxlength="100" required>
+            <input type="email" class="input-form" name="email" aria-label="Email address" placeholder="Email address" autocomplete="email" maxlength="254" required>
+        </div>
+        <div class="form__control">
+            <input type="tel" class="input-form" name="phone" aria-label="Phone number" placeholder="Phone number" autocomplete="tel" maxlength="32">
+            <select name="country" class="input-form" aria-label="Country" autocomplete="country-name">
+                <option value="">Select a country</option>
+                <option>Bangladesh</option>
+                <option>India</option>
+                <option>Pakistan</option>
+                <option>Nepal</option>
+                <option>Maldives</option>
+            </select>
+        </div>
+        <textarea name="message" aria-label="Message" cols="30" rows="10" placeholder="How can we help?" maxlength="5000" required></textarea>
+        <input type="checkbox" name="consent" id="contact-consent" value="yes" required>
+        <label for="contact-consent">I agree to be contacted about my request.</label>
+        <button type="submit" class="submit__btn">Send message</button>
+    </fieldset>
+</form>

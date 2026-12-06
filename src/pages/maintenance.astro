@@ -1,21 +1,20 @@
+---
+import SiteMetadata from "../components/SiteMetadata.astro";
+---
 <!DOCTYPE html><html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
     <meta name="keywords" content="Hosting, Domain, Transfer, Buy Domain, WHMCS">
-    <link rel="canonical" href="https://html.themewant.com/hostie">
     <meta name="robots" content="index, follow">
     <!-- for open graph social media -->
     <meta property="og:title" content="Hostie - Web Hosting &amp; WHMCS HTML Template">
     <meta property="og:description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
-    <meta property="og:image" content="https://www.example.com/image.jpg">
-    <meta property="og:url" content="https://html.themewant.com/hostie/">
     <!-- for twitter sharing -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Hostie - Web Hosting &amp; WHMCS HTML Template">
     <meta name="twitter:description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
-    <meta name="twitter:image" content="https://html.themewant.com/hostie/landing/assets/images/banner/slider-img-01.webp">
     <!-- favicon -->
     <link rel="shortcut icon" type="image/x-icon" href="/assets/images/fav.png">
 
@@ -31,9 +30,10 @@
     <!-- all styles -->
     <link rel="preload stylesheet" href="/assets/css/plugins.min.css" as="style">
     <!-- fontawesome css -->
-    <link rel="preload stylesheet" href="/assets/css/plugins/fontawesome.min.css" as="style">
+    <link rel="preload stylesheet" href="/assets/vendor/fontawesome/css/all.min.css" as="style">
     <!-- Custom css -->
     <link rel="preload stylesheet" href="/assets/css/style.css" as="style">
+    <SiteMetadata />
 </head>
 
 <body class="maintenance-home">

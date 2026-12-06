@@ -48,7 +48,7 @@
 :root {
   --font-primary: "Plus Jakarta Sans", sans-serif;
   --font-secondary: "Inter", sans-serif;
-  --fontawesome: "Font Awesome 6 Pro";
+  --fontawesome: "Font Awesome 6 Free";
   --body-bg: #fff;
   --color-white: #fff;
   --color-primary: #0774FF;
@@ -11999,7 +11999,7 @@ xclip
   top: 50%;
   font-size: 12px;
   transform: translateY(-50%);
-  font-family: "Font Awesome 6 Pro";
+  font-family: "Font Awesome 6 Free";
 }
 @media (max-width: 1200px) {
   .hostie-menu .hostie-desktop-menu .hostie-has-dropdown .hostie-dropdown-main-element::before {
@@ -12084,7 +12084,7 @@ xclip
   position: absolute;
   top: 50%;
   right: 15px;
-  font-family: "Font Awesome 6 Pro";
+  font-family: "Font Awesome 6 Free";
   transform: translateY(-50%);
   color: rgba(255, 255, 255, 0.6);
   transition: all 0.3s ease-in-out;
@@ -12638,7 +12638,7 @@ xclip
 .mobile-menu-main nav ul li.has-droupdown::after {
   position: absolute;
   content: "\f054";
-  font-family: "Font Awesome 6 pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 0;
   font-weight: 400;
@@ -12709,7 +12709,7 @@ xclip
 .header-one .main-nav-desk nav ul li.has-droupdown .submenu.inner-page .sub-dropdown::after {
   position: absolute;
   content: "\f105";
-  font-family: "Font Awesome 6 Pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 25px;
   top: 50%;
@@ -12732,7 +12732,7 @@ xclip
 .header-three .main-nav-desk nav ul li.has-droupdown .submenu.inner-page .sub-dropdown::after {
   position: absolute;
   content: "\f105";
-  font-family: "Font Awesome 6 Pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 25px;
   top: 50%;
@@ -12803,7 +12803,7 @@ header.heder-two .sub-dropdown:hover .submenu.third-lvl.base {
 header.heder-two .sub-dropdown::after {
   position: absolute;
   content: "\f105";
-  font-family: "Font Awesome 6 Pro" !important;
+  font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 20px;
   top: 8px;

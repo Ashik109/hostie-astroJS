@@ -579,7 +579,7 @@
   
       async function getCurrencySymbol(currencyCode) {
           try {
-              const response = await fetch('assets/js/currency/currencies.json');
+              const response = await fetch('/assets/js/currency/currencies.json');
               const data = await response.json();
               const currency = data.find(item => item.cc === currencyCode);
               return currency ? currency.symbol : '$';

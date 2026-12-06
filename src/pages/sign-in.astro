@@ -1,21 +1,20 @@
+---
+import SiteMetadata from "../components/SiteMetadata.astro";
+---
 <!DOCTYPE html><html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
     <meta name="keywords" content="Hosting, Domain, Transfer, Buy Domain, WHMCS">
-    <link rel="canonical" href="https://html.themewant.com/hostie">
     <meta name="robots" content="index, follow">
     <!-- for open graph social media -->
     <meta property="og:title" content="Hostie - Web Hosting &amp; WHMCS HTML Template">
     <meta property="og:description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
-    <meta property="og:image" content="https://www.example.com/image.jpg">
-    <meta property="og:url" content="https://html.themewant.com/hostie/">
     <!-- for twitter sharing -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Hostie - Web Hosting &amp; WHMCS HTML Template">
     <meta name="twitter:description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
-    <meta name="twitter:image" content="https://html.themewant.com/hostie/landing/assets/images/banner/slider-img-01.webp">
     <!-- favicon -->
     <link rel="shortcut icon" type="image/x-icon" href="/assets/images/fav.png">
 
@@ -31,9 +30,10 @@
     <!-- all styles -->
     <link rel="preload stylesheet" href="/assets/css/plugins.min.css" as="style">
     <!-- fontawesome css -->
-    <link rel="preload stylesheet" href="/assets/css/plugins/fontawesome.min.css" as="style">
+    <link rel="preload stylesheet" href="/assets/vendor/fontawesome/css/all.min.css" as="style">
     <!-- Custom css -->
     <link rel="preload stylesheet" href="/assets/css/style.css" as="style">
+    <SiteMetadata />
 </head>
 
 <body>
@@ -42,9 +42,10 @@
             <div class="logo-area">
                 <a href="/"><img src="/assets/images/logo/logo-4.svg" alt=""></a>
             </div>
-            <form action="#">
+            <form method="post">
                 <h2 class="form-title">Sign In</h2>
-                <div class="form-inner">
+                <p>This is an account page preview.</p>
+                <fieldset class="form-inner border-0 p-0" disabled>
                     <div class="single-wrapper">
                         <input type="email" placeholder="Your email" required="">
                     </div>
@@ -56,12 +57,12 @@
                             <input type="checkbox" id="scales" name="scales">
                             <label for="scales">Remember me</label>
                         </div>
-                        <a href="#" class="forgot-password">Forgot password?</a>
+                        <a href="/support/" class="forgot-password">Forgot password?</a>
                     </div>
                     <div class="form-btn">
-                        <button type="submit" class="primary__btn">Log In</button>
+                        <button type="button" class="primary__btn">Log In</button>
                     </div>
-                </div>
+                </fieldset>
                 <p class="sign-in-option">Have no account yet? <a href="/sign-up/">Sign Up</a></p>
             </form>
         </div>
@@ -77,7 +78,7 @@
 
     <!-- side bar area  -->
     <div id="side-bar" class="side-bar header-two">
-        <button class="close-icon-menu" aria-label="Close Menu"><i class="fa-sharp fa-thin fa-xmark"></i></button>
+        <button class="close-icon-menu" aria-label="Close Menu"><i class="fa-solid fa-xmark"></i></button>
         <!-- mobile menu area start -->
         <div class="mobile-menu-main">
             <nav class="nav-main mainmenu-nav mt--30">
@@ -104,11 +105,11 @@
                         <a href="#" class="main">Pages</a>
                         <ul class="submenu mm-collapse">
                             <li><a class="mobile-menu-link" href="/about/">About</a></li>
-                            <li><a class="mobile-menu-link" href="/team/">Affiliate</a></li>
-                            <li><a class="mobile-menu-link" href="/faq/">Pricing</a></li>
-                            <li><a class="mobile-menu-link" href="/book-a-demo/">Sign Up</a></li>
-                            <li><a class="mobile-menu-link" href="/free-audit/">Whois</a></li>
-                            <li><a class="mobile-menu-link" href="/pricing/">Partner</a></li>
+                            <li><a class="mobile-menu-link" href="/affiliate/">Affiliate</a></li>
+                            <li><a class="mobile-menu-link" href="/faq/">FAQ</a></li>
+                            <li><a class="mobile-menu-link" href="/sign-up/">Sign Up</a></li>
+                            <li><a class="mobile-menu-link" href="/whois/">Whois</a></li>
+                            <li><a class="mobile-menu-link" href="/partner/">Partner</a></li>
                             <li><a class="mobile-menu-link" href="/blog/">Blog</a></li>
                             <li><a class="mobile-menu-link" href="/blog-list/">Blog List</a></li>
                             <li><a class="mobile-menu-link" href="/blog-grid-2/">Blog Grid</a></li>

@@ -1,21 +1,20 @@
+---
+import SiteMetadata from "../components/SiteMetadata.astro";
+---
 <!DOCTYPE html><html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
     <meta name="keywords" content="Hosting, Domain, Transfer, Buy Domain, WHMCS">
-    <link rel="canonical" href="https://html.themewant.com/hostie">
     <meta name="robots" content="index, follow">
     <!-- for open graph social media -->
     <meta property="og:title" content="Hostie - Game Hosting &amp; WHMCS Template">
     <meta property="og:description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
-    <meta property="og:image" content="https://www.example.com/image.jpg">
-    <meta property="og:url" content="https://html.themewant.com/hostie/">
     <!-- for twitter sharing -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Hostie - Game Hosting &amp; WHMCS Template">
     <meta name="twitter:description" content="Your Ultimate Solution for Web Hosting &amp; WHMCS">
-    <meta name="twitter:image" content="https://html.themewant.com/hostie/landing/assets/images/banner/slider-img-01.webp">
     <!-- favicon -->
     <link rel="shortcut icon" type="image/x-icon" href="/assets/images/fav.png">
 
@@ -31,9 +30,10 @@
     <!-- all styles -->
     <link rel="preload stylesheet" href="/assets/css/plugins.min.css" as="style">
     <!-- fontawesome css -->
-    <link rel="preload stylesheet" href="/assets/css/plugins/fontawesome.min.css" as="style">
+    <link rel="preload stylesheet" href="/assets/vendor/fontawesome/css/all.min.css" as="style">
     <!-- Custom css -->
     <link rel="preload stylesheet" href="/assets/css/style.css" as="style">
+    <SiteMetadata />
 </head>
 
 <body class="template-game">
@@ -442,7 +442,7 @@
                                                             </a>
                                                         </li>
                                                         <li>
-                                                            <a href="/404/">
+                                                            <a href="/error/">
                                                                 <img src="/assets/images/mega-menu/19.svg" alt="icon">
                                                                 <div class="info">
                                                                     <p>Error</p>
@@ -561,7 +561,7 @@
                     <!-- FOR HEADER RIGHT -->
                     <div class="rts-header__right">
                         <a href="https://hostie-whmcs.themewant.com/login?systpl=hostie-demo7" class="login__btn" target="_blank">login</a>
-                        <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                        <button id="menu-btn" class="mobile__active menu-btn"><i class="fa-solid fa-bars"></i></button>
                     </div>
                 </div>
             </div>
@@ -1117,7 +1117,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1146,7 +1146,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1158,11 +1158,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1181,7 +1181,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1210,7 +1210,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1239,7 +1239,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1268,7 +1268,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1280,11 +1280,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1303,7 +1303,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1318,11 +1318,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1341,7 +1341,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1374,7 +1374,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1403,7 +1403,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1415,11 +1415,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1438,7 +1438,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1467,7 +1467,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1496,7 +1496,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1525,7 +1525,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1537,11 +1537,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1560,7 +1560,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1575,11 +1575,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1598,7 +1598,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1631,7 +1631,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1660,7 +1660,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1672,11 +1672,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1695,7 +1695,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1724,7 +1724,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1753,7 +1753,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1782,7 +1782,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1794,11 +1794,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1817,7 +1817,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1832,11 +1832,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1855,7 +1855,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1888,7 +1888,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1917,7 +1917,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1929,11 +1929,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -1952,7 +1952,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -1981,7 +1981,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2010,7 +2010,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2039,7 +2039,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2051,11 +2051,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2074,7 +2074,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2089,11 +2089,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2112,7 +2112,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2145,7 +2145,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2174,7 +2174,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2186,11 +2186,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2209,7 +2209,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2238,7 +2238,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2267,7 +2267,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2296,7 +2296,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2308,11 +2308,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2331,7 +2331,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2346,11 +2346,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2369,7 +2369,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2402,7 +2402,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2431,7 +2431,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2443,11 +2443,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2466,7 +2466,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2495,7 +2495,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2524,7 +2524,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2553,7 +2553,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2565,11 +2565,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2588,7 +2588,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2603,11 +2603,11 @@
                                                 <span class="current__pricing">$29.00</span>
                                             </div>
                                             <div class="game__single__box__meta__rating">
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
-                                                <i class="fa-sharp fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
                                             </div>
                                         </div>
                                     </div>
@@ -2626,7 +2626,7 @@
                                         </a>
                                         <div class="game__single__box__image__meta">
                                             <div class="off">50% off</div>
-                                            <a href="/game-details/" class="cart__btn"><i class="fa-light fa-cart-shopping"></i> Buy Now</a>
+                                            <a href="/game-details/" class="cart__btn"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
                                         </div>
                                     </div>
                                     <div class="game__single__box__meta">
@@ -2952,8 +2952,8 @@
                         <p>We'll send you news and offers.</p>
                         <form action="#" class="newsletter mx-40">
                             <input type="email" class="home-one" name="email" placeholder="Enter mail" required="">
-                            <span class="icon"><i class="fa-regular fa-envelope-open"></i></span>
-                            <button type="submit"><i class="fa-regular fa-arrow-right"></i></button>
+                            <span class="icon"><i class="fa-solid fa-envelope-open"></i></span>
+                            <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
                         </form>
                         <div class="social__media">
                             <h5>social media</h5>
@@ -2987,7 +2987,7 @@
 
     <!-- side bar area  -->
     <div id="side-bar" class="side-bar header-two">
-        <button class="close-icon-menu" aria-label="Close Menu"><i class="fa-sharp fa-thin fa-xmark"></i></button>
+        <button class="close-icon-menu" aria-label="Close Menu"><i class="fa-solid fa-xmark"></i></button>
         <!-- mobile menu area start -->
         <div class="mobile-menu-main">
             <nav class="nav-main mainmenu-nav mt--30">
@@ -3014,11 +3014,11 @@
                         <a href="#" class="main">Pages</a>
                         <ul class="submenu mm-collapse">
                             <li><a class="mobile-menu-link" href="/about/">About</a></li>
-                            <li><a class="mobile-menu-link" href="/team/">Affiliate</a></li>
-                            <li><a class="mobile-menu-link" href="/faq/">Pricing</a></li>
-                            <li><a class="mobile-menu-link" href="/book-a-demo/">Sign Up</a></li>
-                            <li><a class="mobile-menu-link" href="/free-audit/">Whois</a></li>
-                            <li><a class="mobile-menu-link" href="/pricing/">Partner</a></li>
+                            <li><a class="mobile-menu-link" href="/affiliate/">Affiliate</a></li>
+                            <li><a class="mobile-menu-link" href="/faq/">FAQ</a></li>
+                            <li><a class="mobile-menu-link" href="/sign-up/">Sign Up</a></li>
+                            <li><a class="mobile-menu-link" href="/whois/">Whois</a></li>
+                            <li><a class="mobile-menu-link" href="/partner/">Partner</a></li>
                             <li><a class="mobile-menu-link" href="/blog/">Blog</a></li>
                             <li><a class="mobile-menu-link" href="/blog-list/">Blog List</a></li>
                             <li><a class="mobile-menu-link" href="/blog-grid-2/">Blog Grid</a></li>

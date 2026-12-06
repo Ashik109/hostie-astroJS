@@ -1,0 +1,9 @@
+---
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
+const image = Astro.site ? new URL("/assets/images/about/about-big.png", Astro.site) : undefined;
+---
+
+{canonical && <link rel="canonical" href={canonical.href} />}
+{canonical && <meta property="og:url" content={canonical.href} />}
+{image && <meta property="og:image" content={image.href} />}
+{image && <meta name="twitter:image" content={image.href} />}
