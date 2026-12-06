@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hostie Astro Documentation</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #15213d;
+      --muted: #4c5973;
+      --brand: #3048ca;
+      --line: #dbe2f0;
+      --surface: #fff;
+      --canvas: #f5f7fd;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 1rem/1.7 "Segoe UI", system-ui, sans-serif;
+    }
+    a { color: var(--brand); text-underline-offset: .2em; }
+    a:hover { color: #1b2892; }
+    :focus-visible { outline: 3px solid #526cff; outline-offset: 4px; }
+    .shell { width: min(75rem, calc(100% - 3rem)); margin-inline: auto; }
+    .masthead { background: #fff; border-bottom: 1px solid var(--line); }
+    .masthead .shell { display: flex; align-items: center; gap: .85rem; padding-block: 1rem; }
+    .wordmark { color: var(--ink); font-weight: 800; letter-spacing: -.025em; }
+    .masthead-label { border-inline-start: 1px solid var(--line); padding-inline-start: .85rem; color: var(--muted); font-size: .9rem; }
+    .hero {
+      margin-block: 2rem 1.75rem;
+      padding: clamp(1.7rem, 6vw, 4.5rem);
+      border-radius: 1.55rem;
+      color: #fff;
+      background:
+        radial-gradient(ellipse at 100% 0%, #626ff0 0%, transparent 51%),
+        linear-gradient(125deg, #121d4e, #233681 70%, #3148b0);
+    }
+    .hero h1 { margin: 0; max-width: 16ch; font-size: clamp(2.25rem, 6vw, 4.25rem); line-height: 1.04; letter-spacing: -.055em; }
+    .hero p { margin: 1rem 0 0; color: #e0e7ff; font-size: clamp(1rem, 2vw, 1.2rem); }
+    .hero a { display: inline-block; margin-top: 1.5rem; border-radius: .65rem; padding: .62rem 1rem; color: #243992; background: #fff; font-weight: 700; text-decoration: none; }
+    .hero a:hover { background: #e9edff; }
+    .layout { display: grid; grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr); gap: 1.5rem; align-items: start; padding-bottom: 3rem; }
+    .contents, .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 1rem; }
+    .contents { position: sticky; top: 1.5rem; padding: 1rem; }
+    .contents h2 { color: var(--muted); margin: .2rem .55rem .55rem; font-size: .85rem; }
+    .contents ul { list-style: none; margin: 0; padding: 0; }
+    .contents a { display: block; padding: .5rem .55rem; border-radius: .45rem; color: var(--ink); font-size: .92rem; font-weight: 600; text-decoration: none; line-height: 1.4; }
+    .contents a:hover, .contents a[aria-current] { background: #eef1ff; color: var(--brand); }
+    .panels { display: grid; gap: 1rem; min-width: 0; }
+    .panel { padding: clamp(1.25rem, 4vw, 2.5rem); }
+    .panel h2 { margin: 0 0 .65rem; font-size: clamp(1.45rem, 3vw, 1.95rem); letter-spacing: -.035em; line-height: 1.2; }
+    .panel p, .panel li { color: var(--muted); }
+    .panel > :last-child { margin-bottom: 0; }
+    .panel ul { padding-inline-start: 1.2rem; }
+    .panel li + li { margin-top: .55rem; }
+    code, kbd { border-radius: .3rem; background: #eef2ff; color: #273a84; padding: .12em .3em; overflow-wrap: anywhere; font: .9em ui-monospace, Consolas, monospace; }
+    .command { overflow: hidden; border: 1px solid #283960; border-radius: .75rem; background: #111d38; color: #edf2ff; }
+    .command-header { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .5rem .7rem .5rem 1rem; background: #1b2949; font-size: .85rem; }
+    .command button { color: #edf2ff; background: transparent; border: 1px solid #8d9cc8; border-radius: .4rem; padding: .3rem .55rem; font: inherit; cursor: pointer; }
+    .command button:hover { background: #304674; }
+    .command pre { margin: 0; overflow-x: auto; padding: .9rem 1rem 1rem; }
+    .command code { padding: 0; color: inherit; background: transparent; font-size: .9rem; }
+    .skip-link { position: absolute; inset: .5rem auto auto .5rem; background: #fff; padding: .4rem .8rem; transform: translateY(-150%); z-index: 1; }
+    .skip-link:focus { transform: none; }
+    @media (max-width: 48rem) {
+      .shell { width: min(100% - 1.5rem, 75rem); }
+      .hero { margin-block: 1rem; border-radius: 1rem; }
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+      .contents { position: static; }
+      .contents ul { display: flex; flex-wrap: wrap; gap: .25rem; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#guide" class="skip-link">Skip to the guide</a>
+  <header class="masthead">
+    <div class="shell"><span class="wordmark">Hostie Astro</span><span class="masthead-label">Buyer guide</span></div>
+  </header>
+  <main id="guide" class="shell" tabindex="-1">
+    <header class="hero">
+      <h1>Hostie Astro Documentation</h1>
+      <p>Install, customize, and deploy your Hostie static site.</p>
+      <a href="#start">Get started</a>
+    </header>
+    <div class="layout">
+    <nav class="contents" aria-labelledby="contents-title">
+      <h2 id="contents-title">On this page</h2>
+      <ul>
+        <li><a href="#start">Install and preview</a></li>
+        <li><a href="#customize">Customize the template</a></li>
+        <li><a href="#forms">Configure forms and integrations</a></li>
+        <li><a href="#deploy">Deploy</a></li>
+        <li><a href="#credits">Credits</a></li>
+      </ul>
+    </nav>
+    <div class="panels">
+
+    <section id="start" class="panel" aria-labelledby="start-title">
+      <h2 id="start-title">Install and preview</h2>
+    <p>Install a Node.js version supported by Astro, starting with Node.js 22.23.4. The clean installation was verified with npm 11.21.3. Open a terminal in the folder containing <code>package.json</code>, then run:</p>
+    <div class="command"><div class="command-header"><span>Terminal</span><button type="button" hidden>Copy commands</button></div><pre><code>npm ci
+npm run dev</code></pre></div>
+    <p>Open the local URL printed by Astro. Use <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop the server.</p>
+
+    </section>
+
+    <section id="customize" class="panel" aria-labelledby="customize-title">
+      <h2 id="customize-title">Customize the template</h2>
+    <ul>
+      <li><code>src/pages/</code> contains the page templates. Edit <code>index.astro</code> for the home page and <code>about.astro</code> for <code>/about/</code>.</li>
+      <li><code>src/components/</code> contains the shared contact form, site metadata, and error page.</li>
+      <li><code>public/assets/</code> contains CSS, scripts, images, and fonts. Update <code>css/style.css</code> for the compiled theme styles. Update the corresponding SCSS if you maintain your own SCSS build process.</li>
+      <li>Replace demo logos, names, support links, pricing details, social links, legal copy, and contact details before publishing a customer site.</li>
+    </ul>
+
+    </section>
+
+    <section id="forms" class="panel" aria-labelledby="forms-title">
+      <h2 id="forms-title">Configure forms and integrations</h2>
+    <p>Copy <code>.env.example</code> to <code>.env</code>. Set <code>CONTACT_FORM_ENDPOINT</code> to the public HTTPS URL of a form service or to a root-relative endpoint you host. The Contact and FAQ pages send a standard form-encoded POST containing <code>name</code>, <code>email</code>, <code>phone</code>, <code>country</code>, <code>message</code>, and <code>consent</code>. Configure validation, spam protection, and a success response at the endpoint. Rebuild the site after changing the endpoint. When the field is blank, the form is displayed in preview mode.</p>
+    <p>Account, newsletter, billing, and domain UI are templates for buyer integrations. Connect your own authentication, mailing list, billing, and domain services before offering those functions to visitors.</p>
+
+    </section>
+
+    <section id="deploy" class="panel" aria-labelledby="deploy-title">
+      <h2 id="deploy-title">Deploy</h2>
+    <p>Set <code>SITE_URL</code> to your production origin, for example <code>https://hosting.example.com</code>, to publish canonical URLs and social metadata for your domain.</p>
+    <div class="command"><div class="command-header"><span>Terminal</span><button type="button" hidden>Copy commands</button></div><pre><code>npm run build
+npm run preview</code></pre></div>
+    <p>Deploy the contents of <code>dist/</code> to the root of a static host and configure it to serve directory indexes and the included <code>404.html</code>. Use <code>/about/</code> for internal links. The source files remain in <code>src/pages/</code>.</p>
+
+    </section>
+
+    <section id="credits" class="panel" aria-labelledby="credits-title">
+      <h2 id="credits-title">Credits</h2>
+    <ul>
+      <li><a href="https://reactheme.com/">ReacThemes</a> and <a href="https://themewant.com/">ThemeWant</a> for the source Hostie design and original template assets.</li>
+      <li><a href="https://astro.build/">Astro</a> for static page generation, and <a href="https://fontawesome.com/">Font Awesome Free 6.7.2</a> for icons. The Font Awesome license is included in <code>public/assets/vendor/fontawesome/LICENSE.txt</code>.</li>
+      <li><a href="https://fonts.google.com/">Google Fonts</a> for Inter, Inter Tight, and Plus Jakarta Sans.</li>
+      <li><a href="https://jquery.com/">jQuery</a>, <a href="https://jqueryui.com/">jQuery UI</a>, <a href="https://getbootstrap.com/">Bootstrap</a>, <a href="https://popper.js.org/">Popper</a>, <a href="https://swiperjs.com/">Swiper</a>, <a href="https://gsap.com/">GSAP</a>, <a href="https://github.com/onokumus/metismenu">MetisMenu</a>, <a href="https://github.com/mciastek/sal">Sal</a>, <a href="https://github.com/hernansartorio/jquery-nice-select">jQuery Nice Select</a>, <a href="https://github.com/imakewebthings/waypoints">Waypoints</a>, <a href="https://github.com/bfintal/Counter-Up">Counter-Up</a>, and <a href="https://dimsemenov.com/plugins/magnific-popup/">Magnific Popup</a> for the supplied frontend libraries.</li>
+      <li><a href="https://github.com/fawazahmed0/exchange-api">Currency API</a> for live exchange rates where enabled.</li>
+    </ul>
+    </section>
+    </div>
+    </div>
+  </main>
+  <script>
+    for (const block of document.querySelectorAll(".command")) {
+      const button = block.querySelector("button");
+      const commands = block.querySelector("code");
+      button.hidden = false;
+      button.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(commands.textContent);
+          button.textContent = "Copied";
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(commands);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          button.textContent = "Selected";
+        }
+        setTimeout(() => { button.textContent = "Copy commands"; }, 1800);
+      });
+    }
+
+    function markCurrentSection() {
+      const current = location.hash || "#start";
+      for (const link of document.querySelectorAll(".contents a")) {
+        if (link.hash === current) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      }
+    }
+    markCurrentSection();
+    window.addEventListener("hashchange", markCurrentSection);
+  </script>
+</body>
+</html>
