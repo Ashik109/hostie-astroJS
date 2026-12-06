@@ -200,6 +200,7 @@
             &::after {
                 content: "\f078";
                 font-family: var(--fontawesome);
+                font-weight: 900;
                 left: 60%;
                 font-size: 12px;
                 top: 8px;
@@ -214,6 +215,7 @@
             &.open::after {
                 content: "\f077";
                 font-family: var(--fontawesome);
+                font-weight: 900;
             }
 
             &::after {

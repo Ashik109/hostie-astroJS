@@ -12000,6 +12000,7 @@ xclip
   font-size: 12px;
   transform: translateY(-50%);
   font-family: "Font Awesome 6 Free";
+  font-weight: 900;
 }
 @media (max-width: 1200px) {
   .hostie-menu .hostie-desktop-menu .hostie-has-dropdown .hostie-dropdown-main-element::before {
@@ -12085,6 +12086,7 @@ xclip
   top: 50%;
   right: 15px;
   font-family: "Font Awesome 6 Free";
+  font-weight: 900;
   transform: translateY(-50%);
   color: rgba(255, 255, 255, 0.6);
   transition: all 0.3s ease-in-out;
@@ -12641,7 +12643,7 @@ xclip
   font-family: "Font Awesome 6 Free" !important;
   font-size: 16px;
   right: 0;
-  font-weight: 400;
+  font-weight: 900;
   top: 5px;
   padding: 8px 13px;
   color: var(--color-title);
@@ -12710,6 +12712,7 @@ xclip
   position: absolute;
   content: "\f105";
   font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900;
   font-size: 16px;
   right: 25px;
   top: 50%;
@@ -12733,6 +12736,7 @@ xclip
   position: absolute;
   content: "\f105";
   font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900;
   font-size: 16px;
   right: 25px;
   top: 50%;
@@ -12804,6 +12808,7 @@ header.heder-two .sub-dropdown::after {
   position: absolute;
   content: "\f105";
   font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900;
   font-size: 16px;
   right: 20px;
   top: 8px;
@@ -14052,7 +14057,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   height: 16px;
   width: 16px;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: 900;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -14098,7 +14103,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   width: 16px;
   line-height: 16px;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: 900;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -15826,7 +15831,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   height: 16px;
   width: 16px;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: 900;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -18534,7 +18539,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   height: 16px;
   width: 16px;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: 900;
   display: inline-flex;
   justify-content: center;
   align-items: center;
@@ -20951,6 +20956,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
 .progress-wrap::after {
   position: absolute;
   font-family: var(--fontawesome);
+  font-weight: 900;
   content: "\f062";
   text-align: center;
   line-height: 46px;
@@ -20979,6 +20985,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
 .progress-wrap::before {
   position: absolute;
   font-family: var(--fontawesome);
+  font-weight: 900;
   content: "\f062";
   text-align: center;
   line-height: 46px;
@@ -21831,10 +21838,12 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
 .rts-faq__accordion .accordion .accordion-item .accordion-header .accordion-button:not(.collapsed)::after {
   content: "\f068";
   font-family: var(--fontawesome);
+  font-weight: 900;
 }
 .rts-faq__accordion .accordion .accordion-item .accordion-header .accordion-button::after {
   content: "+";
   font-family: var(--fontawesome);
+  font-weight: 900;
   background-image: none;
   height: 26px;
   width: 26px;
@@ -22533,6 +22542,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
   transform: translateY(-50%);
   content: "\f00c";
   font-family: var(--fontawesome);
+  font-weight: 900;
   height: 20px;
   width: 20px;
   font-size: 10px;
@@ -24868,6 +24878,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
 .domain__options .domain__search .nice-select::after {
   content: "\f078";
   font-family: var(--fontawesome);
+  font-weight: 900;
   left: 60%;
   font-size: 12px;
   top: 8px;
@@ -24880,6 +24891,7 @@ header.heder-two .sub-dropdown .submenu.third-lvl.base {
 .domain__options .domain__search .nice-select.open::after {
   content: "\f077";
   font-family: var(--fontawesome);
+  font-weight: 900;
 }
 .domain__options .domain__search .nice-select::after {
   border-bottom: unset;

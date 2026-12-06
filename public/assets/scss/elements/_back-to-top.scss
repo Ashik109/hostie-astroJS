@@ -32,6 +32,7 @@
 .progress-wrap::after {
 	position: absolute;
 	font-family:var(--fontawesome);
+	font-weight: 900;
 	content: '\f062';
 	text-align: center;
 	line-height: 46px;
@@ -59,6 +60,7 @@
 .progress-wrap::before {
 	position: absolute;
 	font-family:var(--fontawesome);
+	font-weight: 900;
 	content: '\f062';
 	text-align: center;
 	line-height: 46px;

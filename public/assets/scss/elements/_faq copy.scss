@@ -73,12 +73,14 @@
                             &::after {
                                 content: '\f068';
                                 font-family: var(--fontawesome);
+                                font-weight: 900;
                             }
                         }
 
                         &::after {
                             content: '\2b';
                             font-family: var(--fontawesome);
+                            font-weight: 900;
                             background-image: none;
                             height: 26px;
                             width: 26px;
